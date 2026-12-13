@@ -1,0 +1,33 @@
+5
+202600001 
+Ahmed Rahman 
+CSE 1st 3.85 Active 1234 3
+CProgramming 5 P P A P P
+Mathematics 4 P A P P
+English 3 P P P
+202600002
+Sara Khan 
+CSE 1st 3.92 Active 2234 4
+CProgramming 6 P P P P A P
+Mathematics 5 P P A P P
+English 4 P A P P
+Physics 4 P P P A
+202600003 
+Rahim Uddin 
+EEE 2nd 3.40 Active 3234 3
+Circuit 5 P A P P P
+Physics 4 A P P A
+Mathematics 5 P P P A P
+202600004 
+Karim Ali 
+CSE 2nd 2.80 Probation 4234 4
+CProgramming 5 A A P P A
+Mathematics 4 P A A P
+English 3 A P A
+Statistics 4 P P A A
+202600005 
+Nusrat Jahan 
+BBA 1st 3.65 Active 5234 3
+Accounting 4 P P P A
+Economics 5 P A P P P
+English 3 P P P
