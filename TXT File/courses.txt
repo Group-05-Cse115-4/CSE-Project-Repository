@@ -1,0 +1,20 @@
+LIZN|CSE101|Programming Language
+AHRF|CSE102|Data Structures
+NRO|CSE103|Discrete Mathematics
+MSRB|CSE104|Digital Logic Design
+FZRN|CSE201|Database Management Systems
+MDHS|CSE202|Object Oriented Programming
+SDIS|CSE203|Computer Networks
+TRAH|CSE204|Software Engineering
+NBSL|EEE101|Basic Electrical Circuits
+RZKR|EEE102|Electronics I
+SHMA|EEE201|Electrical Machines
+IMHS|EEE202|Signals and Systems
+AFCH|BBA101|Principles of Management
+MTAL|BBA102|Financial Accounting
+FHKH|BBA201|Marketing Management
+ARFR|ENG101|English Composition
+SMKB|ENG102|Academic Writing
+SFAM|CIV101|Engineering Mechanics
+NFMD|CIV102|Structural Analysis
+KMUD|CIV201|Surveying

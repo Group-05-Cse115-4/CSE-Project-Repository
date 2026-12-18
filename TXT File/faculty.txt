@@ -1,0 +1,20 @@
+LIZN|Lazina Ibnat Zaman|CSE|1001
+AHRF|Ariha Arif|CSE|1002
+NRO|Nusrat Zahan Rouf|CSE|1003
+MSRB|Dr. Mohammad Shifat-E-Rabbi|CSE|1004
+FZRN|Farzana Rahman|CSE|1005
+MDHS|Mahmudul Hasan|CSE|1006
+SDIS|Sadia Islam|CSE|1007
+TRAH|Tariq Ahmed|CSE|1008
+NBSL|Nabila Sultana|EEE|1009
+RZKR|Rezaul Karim|EEE|1010
+SHMA|Sharmeen Akter|EEE|1011
+IMHS|Imran Hossain|EEE|1012
+AFCH|Afsana Chowdhury|BBA|1013
+MTAL|Muntasir Alam|BBA|1014
+FHKH|Fariha Khan|BBA|1015
+ARFR|Arifur Rahman|ENG|1016
+SMKB|Sumaiya Kabir|ENG|1017
+SFAM|Saif Ahmed|CIVIL|1018
+NFMD|Nafisa Mahmud|CIVIL|1019
+KMUD|Kamal Uddin|CIVIL|1020

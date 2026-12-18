@@ -1,0 +1,103 @@
+============================================================
+             STUDENT MANAGEMENT SYSTEM
+                  ATTENDANCE REGISTER
+============================================================
+Sample attendance history for demonstration.
+Attendance codes: P = Present | A = Absent
+
+Faculty: Lazina Ibnat Zaman | Date: 01-12-2026 | Course: CSE101
+ID: 1001 | Name: Aarav Rahman | Status: Present
+ID: 1004 | Name: Tanvir Ahmed | Status: Present
+ID: 1006 | Name: Sadia Roy | Status: Present
+ID: 1021 | Name: Tahmid Rahman | Status: Present
+ID: 1024 | Name: Israt Ahmed | Status: Present
+ID: 1026 | Name: Mim Roy | Status: Present
+-----------------------------------------
+Faculty: Ariha Arif | Date: 01-12-2026 | Course: CSE102
+ID: 1008 | Name: Raisa Karim | Status: Present
+ID: 1011 | Name: Fahim Mahmud | Status: Present
+ID: 1013 | Name: Rafi Khan | Status: Present
+ID: 1028 | Name: Lamisa Karim | Status: Present
+ID: 1031 | Name: Aarav Mahmud | Status: Present
+ID: 1033 | Name: Nusrat Khan | Status: Present
+-----------------------------------------
+Faculty: Nusrat Zahan Rouf | Date: 01-12-2026 | Course: CSE103
+ID: 1015 | Name: Shafin Uddin | Status: Present
+ID: 1018 | Name: Jannat Rashid | Status: Present
+ID: 1020 | Name: Samira Morshed | Status: Present
+ID: 1035 | Name: Farhan Uddin | Status: Present
+ID: 1038 | Name: Raisa Rashid | Status: Present
+ID: 1040 | Name: Maliha Morshed | Status: Present
+-----------------------------------------
+Faculty: Dr. Mohammad Shifat-E-Rabbi | Date: 01-12-2026 | Course: CSE104
+ID: 1002 | Name: Ayesha Sultana | Status: Present
+ID: 1005 | Name: Farhan Hasan | Status: Present
+ID: 1007 | Name: Mehedi Hossain | Status: Present
+ID: 1022 | Name: Sumaiya Sultana | Status: Present
+ID: 1025 | Name: Rahat Hasan | Status: Present
+ID: 1027 | Name: Ashik Hossain | Status: Present
+-----------------------------------------
+Faculty: Lazina Ibnat Zaman | Date: 03-12-2026 | Course: CSE101
+ID: 1001 | Name: Aarav Rahman | Status: Present
+ID: 1004 | Name: Tanvir Ahmed | Status: Present
+ID: 1006 | Name: Sadia Roy | Status: Present
+ID: 1021 | Name: Tahmid Rahman | Status: Present
+ID: 1024 | Name: Israt Ahmed | Status: Present
+ID: 1026 | Name: Mim Roy | Status: Present
+-----------------------------------------
+Faculty: Ariha Arif | Date: 03-12-2026 | Course: CSE102
+ID: 1008 | Name: Raisa Karim | Status: Present
+ID: 1011 | Name: Fahim Mahmud | Status: Present
+ID: 1013 | Name: Rafi Khan | Status: Present
+ID: 1028 | Name: Lamisa Karim | Status: Present
+ID: 1031 | Name: Aarav Mahmud | Status: Present
+ID: 1033 | Name: Nusrat Khan | Status: Present
+-----------------------------------------
+Faculty: Nusrat Zahan Rouf | Date: 03-12-2026 | Course: CSE103
+ID: 1015 | Name: Shafin Uddin | Status: Present
+ID: 1018 | Name: Jannat Rashid | Status: Present
+ID: 1020 | Name: Samira Morshed | Status: Present
+ID: 1035 | Name: Farhan Uddin | Status: Present
+ID: 1038 | Name: Raisa Rashid | Status: Present
+ID: 1040 | Name: Maliha Morshed | Status: Present
+-----------------------------------------
+Faculty: Dr. Mohammad Shifat-E-Rabbi | Date: 03-12-2026 | Course: CSE104
+ID: 1002 | Name: Ayesha Sultana | Status: Present
+ID: 1005 | Name: Farhan Hasan | Status: Present
+ID: 1007 | Name: Mehedi Hossain | Status: Present
+ID: 1022 | Name: Sumaiya Sultana | Status: Present
+ID: 1025 | Name: Rahat Hasan | Status: Present
+ID: 1027 | Name: Ashik Hossain | Status: Present
+-----------------------------------------
+Faculty: Lazina Ibnat Zaman | Date: 05-12-2026 | Course: CSE101
+ID: 1001 | Name: Aarav Rahman | Status: Present
+ID: 1004 | Name: Tanvir Ahmed | Status: Present
+ID: 1006 | Name: Sadia Roy | Status: Present
+ID: 1021 | Name: Tahmid Rahman | Status: Present
+ID: 1024 | Name: Israt Ahmed | Status: Present
+ID: 1026 | Name: Mim Roy | Status: Present
+-----------------------------------------
+Faculty: Ariha Arif | Date: 05-12-2026 | Course: CSE102
+ID: 1008 | Name: Raisa Karim | Status: Present
+ID: 1011 | Name: Fahim Mahmud | Status: Present
+ID: 1013 | Name: Rafi Khan | Status: Present
+ID: 1028 | Name: Lamisa Karim | Status: Present
+ID: 1031 | Name: Aarav Mahmud | Status: Present
+ID: 1033 | Name: Nusrat Khan | Status: Present
+-----------------------------------------
+Faculty: Nusrat Zahan Rouf | Date: 05-12-2026 | Course: CSE103
+ID: 1015 | Name: Shafin Uddin | Status: Present
+ID: 1018 | Name: Jannat Rashid | Status: Present
+ID: 1020 | Name: Samira Morshed | Status: Present
+ID: 1035 | Name: Farhan Uddin | Status: Present
+ID: 1038 | Name: Raisa Rashid | Status: Present
+ID: 1040 | Name: Maliha Morshed | Status: Present
+-----------------------------------------
+Faculty: Dr. Mohammad Shifat-E-Rabbi | Date: 05-12-2026 | Course: CSE104
+ID: 1002 | Name: Ayesha Sultana | Status: Present
+ID: 1005 | Name: Farhan Hasan | Status: Present
+ID: 1007 | Name: Mehedi Hossain | Status: Present
+ID: 1022 | Name: Sumaiya Sultana | Status: Present
+ID: 1025 | Name: Rahat Hasan | Status: Present
+ID: 1027 | Name: Ashik Hossain | Status: Present
+-----------------------------------------
